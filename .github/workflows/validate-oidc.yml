@@ -12,6 +12,8 @@ permissions:
 jobs:
   verificar-identidad:
     runs-on: ubuntu-latest
+    env:
+      AWS_STS_REGIONAL_ENDPOINTS: regional
     steps:
       - name: Checkout repositorio
         uses: actions/checkout@v4
