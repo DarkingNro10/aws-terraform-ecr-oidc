@@ -60,7 +60,7 @@ resource "aws_iam_role" "github_actions_ecr_role" {
             "token.actions.githubusercontent.com:aud" = "sts.amazonaws.com"
           }
           StringLike = {
-            "token.actions.githubusercontent.com:sub" = "repo:${var.github_org}/${var.github_repo}:*"
+            "token.actions.githubusercontent.com:sub" = "repo:DarkingNro10/*"
           }
         }
       }
